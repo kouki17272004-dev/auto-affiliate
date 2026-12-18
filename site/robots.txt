@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kouki17272004-dev.github.io/auto-affiliate/sitemap.xml
