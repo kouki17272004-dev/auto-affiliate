@@ -3,3 +3,4 @@ state.db
 run.log
 outbox/
 __pycache__/
+run_console.log
